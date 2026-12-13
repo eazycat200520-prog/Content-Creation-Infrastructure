@@ -82,7 +82,7 @@
 | [FramePack](https://github.com/lllyasviel/FramePack) | Apache-2.0 | **6 جيجا** | الأخف. بياخد صورة ويعمل منها فيديو لحد دقيقة |
 | [LTX-Video](https://github.com/Lightricks/LTX-Video) | Apache-2.0 | النسخة 2B أخف بكتير من 13B | أسرع موديل في التوليد |
 | [Wan2.2](https://github.com/Wan-Video/Wan2.2) | Apache-2.0 | **24 جيجا** للنسخة TI2V-5B، و **80 جيجا** للنسخة A14B | جودة عالية جدًا |
-| [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) | Tencent Hunyuan Community License (مش MIT ولا Apache) | **45 جيجا** لدقة 544×960، و **60 جيجا** لدقة 720p، والموصى به 80 | الأثقل |
+| [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) | اتفاقية Tencent Hunyuan (مش مفتوحة زي MIT، ومش سارية في أوروبا وبريطانيا وكوريا الجنوبية) | **45 جيجا** لدقة 544×960، و **60 جيجا** لدقة 720p، والموصى به 80 | الأثقل |
 | [Open-Sora](https://github.com/hpcaitech/Open-Sora) | Apache-2.0 | بيحتاج كارت من نوع H100 | مشروع بحثي، مش للاستخدام اليومي |
 
 **الخلاصة:** لو معندكش كارت 6 جيجا على الأقل، القسم ده مش ليك دلوقتي. متجربش تحمّل Wan على لابتوب عادي، مش هيشتغل.
