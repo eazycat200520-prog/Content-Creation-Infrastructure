@@ -1,0 +1,6 @@
+# ملفات مؤقتة ومخرجات
+__pycache__/
+*.pyc
+.env
+output/
+*.srt.tmp
